@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "819372546836",
+    "project_id": "eventapp-ef374",
+    "storage_bucket": "eventapp-ef374.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819372546836:android:3b12ddb35bd7be12cc8001",
+        "android_client_info": {
+          "package_name": "com.example.event_app_rafiky"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-JduZUo52qNOFgQ0K6t1N7Ux2vk_JJl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
